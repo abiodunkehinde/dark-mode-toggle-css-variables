@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dark Mode</title>
+  <style>
+    :root { --bg: #f8f9fa; --text: #2c3e50; --card: white; }
+    [data-theme="dark"] { --bg: #2c3e50; --text: #ecf0f1; --card: #34495e; }
+    body { background: var(--bg); color: var(--text); transition: 0.3s; height: 100vh; margin: 0; display: flex; flex-direction: column; align-items: center; padding: 40px; }
+    .card { background: var(--card); padding: 30px; border-radius: 12px; width: 300px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .toggle { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Dark Mode</h2>
+    <p>Toggle theme using checkbox.</p>
+  </div>
+  <label class="toggle">
+    <input type="checkbox" onclick="document.documentElement.dataset.theme = this.checked ? 'dark' : ''">
+    Toggle Dark Mode
+  </label>
+</body>
+</html>
